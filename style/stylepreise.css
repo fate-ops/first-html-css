@@ -1,0 +1,66 @@
+            header {
+                background-color: lightgreen;
+                padding: 3%;
+                text-align: center;
+                border-bottom: 5px solid green;
+            }
+
+            header a {
+                margin: 0 15px;
+                text-decoration: none;
+                color: black;
+                font-weight: bold;
+                font-size: 100%;
+                font-family: Arial, Helvetica, sans-serif;
+                transition: color 0.2s;
+            }
+
+            header a:hover {
+                color: white;
+                text-decoration: none;
+            }
+
+            header a:active {
+                color: lightgray;
+            }
+
+            h1 {
+                font-family:Arial, Helvetica, sans-serif;
+                display: flex;
+                justify-content: center;
+            }
+
+            h2 {
+                font-family: Arial, Helvetica, sans-serif;
+                display: flex;
+                justify-content: center;
+            }
+
+            p {
+                font-family: Arial, Helvetica, sans-serif;
+            }
+            
+            table {
+                font-family: Arial, Helvetica, sans-serif;
+                border-collapse: collapse;
+            }
+
+            table td, th {
+                border: 1px solid black;
+            }
+
+            .piz {
+                width: 400px;
+            }
+
+            th {
+                background-color: lightgreen;
+                text-align: center;
+            }
+
+            .preise-container {
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+            }
+
